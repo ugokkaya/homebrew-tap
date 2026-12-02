@@ -1,6 +1,6 @@
 cask "snipvero" do
-  version "0.2.0-beta.1"
-  sha256 "91e75dc908e3c27065935533f0c488c26f2dff655751c67124d3a95ac5f1914e"
+  version "0.2.0-beta.2"
+  sha256 "d1761330aee95b2f2c0cf6116740e3a46dc2583f3c81893a713f0ad565cb6286"
 
   url "https://github.com/ugokkaya/Snipvero/releases/download/v#{version}/Snipvero_#{version}_aarch64.dmg"
   name "Snipvero"
